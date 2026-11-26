@@ -1,0 +1,15 @@
+# 930047 - MOVING PICTURES - TVNZ
+
+Ward-Beck Systems job **930047**, 1993\|26 (console).
+
+In the archive: [1990-1999/93047 - MOVING PICTURES - TVNZ](https://wardbecksystems.github.io/WBSps.ca/2026/Consoles/1990-1999/93047%20-%20MOVING%20PICTURES%20-%20TVNZ/index.html)
+
+Scans, photos and PDFs stay offline; the notes (`.md`, the text read from each page) are here.
+
+## Files
+
+- [1989 - 93047 - DOC - 093047-04-001 - NOTE NOTE NORMALLED JACK PAIR NOTE CAMERA PRUGRAN.jpg](1989%20-%2093047%20-%20DOC%20-%20093047-04-001%20-%20NOTE%20NOTE%20NORMALLED%20JACK%20PAIR%20NOTE%20CAMERA%20PRUGRAN.jpg.md)
+- [1993 - 93047-01-001 - MOVING PICTURES TVNZ OUTSIDE BROADCAST FUNCTIONAL - DRN DRG - ISS 1.jpg](1993%20-%2093047-01-001%20-%20MOVING%20PICTURES%20TVNZ%20OUTSIDE%20BROADCAST%20FUNCTIONAL%20-%20DRN%20DRG%20-%20ISS%201.jpg.md)
+
+---
+© Ward-Beck Systems · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)

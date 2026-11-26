@@ -1,0 +1,17 @@
+# 940410
+
+Ward-Beck Systems job **940410**, 1994\|27 (console).
+
+In the archive: [1990-1999/940410](https://wardbecksystems.github.io/WBSps.ca/2026/Consoles/1990-1999/940410/index.html)
+
+Scans, photos and PDFs stay offline; the notes (`.md`, the text read from each page) are here.
+
+## Files
+
+- [1994 - 940410 - Binder spine - CJIB VERNON - RENAISSANCE MKII STEREO AUDIO CONSOLE (01).jpg](1994%20-%20940410%20-%20Binder%20spine%20-%20CJIB%20VERNON%20-%20RENAISSANCE%20MKII%20STEREO%20AUDIO%20CONSOLE%20%2801%29.jpg.md)
+- [1994 - 940410 - Binder spine - CJIB VERNON - RENAISSANCE MKII STEREO AUDIO CONSOLE (02).jpg](1994%20-%20940410%20-%20Binder%20spine%20-%20CJIB%20VERNON%20-%20RENAISSANCE%20MKII%20STEREO%20AUDIO%20CONSOLE%20%2802%29.jpg.md)
+- [1994 - 940410 - DOC - 2021-3-16-22-57-52.jpg](1994%20-%20940410%20-%20DOC%20-%202021-3-16-22-57-52.jpg.md)
+- [1994 - 940410 - DOC - 940410-04-001 - FUTURE MODULES ARE FULLY WRED BUT NOT SUPPLIED.jpg](1994%20-%20940410%20-%20DOC%20-%20940410-04-001%20-%20FUTURE%20MODULES%20ARE%20FULLY%20WRED%20BUT%20NOT%20SUPPLIED.jpg.md)
+
+---
+© Ward-Beck Systems · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)

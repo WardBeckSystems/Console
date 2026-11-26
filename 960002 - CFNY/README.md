@@ -1,0 +1,20 @@
+# 960002 - CFNY
+
+Ward-Beck Systems job **960002**, 1996\|29 (console).
+
+In the archive: [1990-1999/96002 - CFNY](https://wardbecksystems.github.io/WBSps.ca/2026/Consoles/1990-1999/96002%20-%20CFNY/index.html)
+
+Scans, photos and PDFs stay offline; the notes (`.md`, the text read from each page) are here.
+
+## Files
+
+- [1996 - 96002 - DOC - 96002-04-004 - CFNY ENG MASTER CONTROL ROOM.jpg](1996%20-%2096002%20-%20DOC%20-%2096002-04-004%20-%20CFNY%20ENG%20MASTER%20CONTROL%20ROOM.jpg.md)
+- [1996 - 96002 - DOC - Scan_20210323 (2).jpg](1996%20-%2096002%20-%20DOC%20-%20Scan_20210323%20%282%29.jpg.md)
+- [1996 - 96002 - DOC - Scan_20210323 (3).jpg](1996%20-%2096002%20-%20DOC%20-%20Scan_20210323%20%283%29.jpg.md)
+- [1996 - 96002 - DOC - Scan_20210323.jpg](1996%20-%2096002%20-%20DOC%20-%20Scan_20210323.jpg.md)
+- [1996 - 96002-01-001 - CFNY SYSTEM INTERCONNECT - ISS 1.jpg](1996%20-%2096002-01-001%20-%20CFNY%20SYSTEM%20INTERCONNECT%20-%20ISS%201.jpg.md)
+- [1996 - 96002-01-002 - CFNY TURRET SCHEMATIC - ISS 1.jpg](1996%20-%2096002-01-002%20-%20CFNY%20TURRET%20SCHEMATIC%20-%20ISS%201.jpg.md)
+- [1996 - 96002-01-003 - CFNY TURRET INTERFACE - ISS 1.jpg](1996%20-%2096002-01-003%20-%20CFNY%20TURRET%20INTERFACE%20-%20ISS%201.jpg.md)
+
+---
+© Ward-Beck Systems · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)

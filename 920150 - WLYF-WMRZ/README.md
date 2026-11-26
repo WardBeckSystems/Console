@@ -1,0 +1,19 @@
+# 920150 - WLYF-WMRZ
+
+Ward-Beck Systems job **920150**, 1992\|25 (console).
+
+In the archive: [1990-1999/920150 - WLYF-WMRZ](https://wardbecksystems.github.io/WBSps.ca/2026/Consoles/1990-1999/920150%20-%20WLYF-WMRZ/index.html)
+
+Scans, photos and PDFs stay offline; the notes (`.md`, the text read from each page) are here.
+
+## Files
+
+- [1992 - 920150 - Binder spine - WLYF-WMRZ - R1000 RADIO CONSOLE (01).jpg](1992%20-%20920150%20-%20Binder%20spine%20-%20WLYF-WMRZ%20-%20R1000%20RADIO%20CONSOLE%20%2801%29.jpg.md)
+- [1992 - 920150 - Binder spine - WLYF-WMRZ - R1000 RADIO CONSOLE (02).jpg](1992%20-%20920150%20-%20Binder%20spine%20-%20WLYF-WMRZ%20-%20R1000%20RADIO%20CONSOLE%20%2802%29.jpg.md)
+- [1992 - 920150 - Binder spine - WLYF-WMRZ - R1000 RADIO CONSOLE (03).jpg](1992%20-%20920150%20-%20Binder%20spine%20-%20WLYF-WMRZ%20-%20R1000%20RADIO%20CONSOLE%20%2803%29.jpg.md)
+- [1992 - 920150 - Binder spine - WLYF-WMRZ - R1000 RADIO CONSOLE (04).jpg](1992%20-%20920150%20-%20Binder%20spine%20-%20WLYF-WMRZ%20-%20R1000%20RADIO%20CONSOLE%20%2804%29.jpg.md)
+- [1992 - 920150 - Binder spine - WLYF-WMRZ - R1000 RADIO CONSOLE (05).jpg](1992%20-%20920150%20-%20Binder%20spine%20-%20WLYF-WMRZ%20-%20R1000%20RADIO%20CONSOLE%20%2805%29.jpg.md)
+- [1992 - 920150-01-001 - WLYF WMRZ R1000 RADIO CONSOLE FUNCTIONAL - DRN DRG - ISS 3.jpg](1992%20-%20920150-01-001%20-%20WLYF%20WMRZ%20R1000%20RADIO%20CONSOLE%20FUNCTIONAL%20-%20DRN%20DRG%20-%20ISS%203.jpg.md)
+
+---
+© Ward-Beck Systems · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)

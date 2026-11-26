@@ -1,0 +1,17 @@
+# 930233
+
+Ward-Beck Systems job **930233**, 1993\|26 (console).
+
+In the archive: [1990-1999/930233](https://wardbecksystems.github.io/WBSps.ca/2026/Consoles/1990-1999/930233/index.html)
+
+Scans, photos and PDFs stay offline; the notes (`.md`, the text read from each page) are here.
+
+## Files
+
+- [1993 - 930233 - Binder spine - CBC TORONTO - BELTPACK POWER & PROGRAM SOUND SYSTEM (01).jpg](1993%20-%20930233%20-%20Binder%20spine%20-%20CBC%20TORONTO%20-%20BELTPACK%20POWER%20%26%20PROGRAM%20SOUND%20SYSTEM%20%2801%29.jpg.md)
+- [1993 - 930233 - Binder spine - CBC TORONTO - BELTPACK POWER & PROGRAM SOUND SYSTEM (02).jpg](1993%20-%20930233%20-%20Binder%20spine%20-%20CBC%20TORONTO%20-%20BELTPACK%20POWER%20%26%20PROGRAM%20SOUND%20SYSTEM%20%2802%29.jpg.md)
+- [1993 - 930233 - DOC - Scan_20210323.jpg](1993%20-%20930233%20-%20DOC%20-%20Scan_20210323.jpg.md)
+- [1993 - 930233-04-001 - INTERPHONE POWER PROGRAM SOUND SYSTEM FRONT AND REAR VIEW LAYOUT - ISS 1.jpg](1993%20-%20930233-04-001%20-%20INTERPHONE%20POWER%20PROGRAM%20SOUND%20SYSTEM%20FRONT%20AND%20REAR%20VIEW%20LAYOUT%20-%20ISS%201.jpg.md)
+
+---
+© Ward-Beck Systems · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)
