@@ -1,0 +1,3 @@
+[submodule "EuroConsole"]
+	path = EuroConsole
+	url = https://github.com/WardBeckSystems/CONSOLE.EuroConsole.git
