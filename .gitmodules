@@ -1,3 +1,768 @@
 [submodule "EuroConsole"]
 	path = EuroConsole
 	url = https://github.com/WardBeckSystems/CONSOLE.EuroConsole.git
+[submodule "1968 - Little Green Giant (LGG, baby Beck)"]
+	path = 1968 - Little Green Giant (LGG, baby Beck)
+	url = https://github.com/WardBeckSystems/CONSOLE.1968-Little-Green-Giant-LGG-baby-Beck.git
+[submodule "1984 - T1202A (serial 8405073)"]
+	path = 1984 - T1202A (serial 8405073)
+	url = https://github.com/WardBeckSystems/CONSOLE.1984-T1202A-serial-8405073.git
+[submodule "1990 - 900412 - ST console (9004121)"]
+	path = 1990 - 900412 - ST console (9004121)
+	url = https://github.com/WardBeckSystems/CONSOLE.1990-900412-ST-console-9004121.git
+[submodule "24x12 console (brochure)"]
+	path = 24x12 console (brochure)
+	url = https://github.com/WardBeckSystems/CONSOLE.24x12-console-brochure.git
+[submodule "710023 - CBC Montreal"]
+	path = 710023 - CBC Montreal
+	url = https://github.com/WardBeckSystems/CONSOLE.710023-CBC-Montreal.git
+[submodule "710032 - CKEY Radio, Toronto"]
+	path = 710032 - CKEY Radio, Toronto
+	url = https://github.com/WardBeckSystems/CONSOLE.710032-CKEY-Radio-Toronto.git
+[submodule "710036 - CFTO TV, Toronto"]
+	path = 710036 - CFTO TV, Toronto
+	url = https://github.com/WardBeckSystems/CONSOLE.710036-CFTO-TV-Toronto.git
+[submodule "710050 - WWL TV, New Orleans"]
+	path = 710050 - WWL TV, New Orleans
+	url = https://github.com/WardBeckSystems/CONSOLE.710050-WWL-TV-New-Orleans.git
+[submodule "720012 - CHAN TV, Vancouver"]
+	path = 720012 - CHAN TV, Vancouver
+	url = https://github.com/WardBeckSystems/CONSOLE.720012-CHAN-TV-Vancouver.git
+[submodule "720028 - Boston (title block cut off in the ad)"]
+	path = 720028 - Boston (title block cut off in the ad)
+	url = https://github.com/WardBeckSystems/CONSOLE.720028-Boston-title-block-cut-off-in-the-ad.git
+[submodule "720032 - CHCH TV, Hamilton"]
+	path = 720032 - CHCH TV, Hamilton
+	url = https://github.com/WardBeckSystems/CONSOLE.720032-CHCH-TV-Hamilton.git
+[submodule "730001 - ABC WLS TV, Chicago"]
+	path = 730001 - ABC WLS TV, Chicago
+	url = https://github.com/WardBeckSystems/CONSOLE.730001-ABC-WLS-TV-Chicago.git
+[submodule "730028 - CKWX, Vancouver"]
+	path = 730028 - CKWX, Vancouver
+	url = https://github.com/WardBeckSystems/CONSOLE.730028-CKWX-Vancouver.git
+[submodule "730030"]
+	path = 730030
+	url = https://github.com/WardBeckSystems/CONSOLE.730030.git
+[submodule "730034 - WBEN, Buffalo NY"]
+	path = 730034 - WBEN, Buffalo NY
+	url = https://github.com/WardBeckSystems/CONSOLE.730034-WBEN-Buffalo-NY.git
+[submodule "730035 - CJOH TV, Ottawa"]
+	path = 730035 - CJOH TV, Ottawa
+	url = https://github.com/WardBeckSystems/CONSOLE.730035-CJOH-TV-Ottawa.git
+[submodule "730050"]
+	path = 730050
+	url = https://github.com/WardBeckSystems/CONSOLE.730050.git
+[submodule "730065"]
+	path = 730065
+	url = https://github.com/WardBeckSystems/CONSOLE.730065.git
+[submodule "740062"]
+	path = 740062
+	url = https://github.com/WardBeckSystems/CONSOLE.740062.git
+[submodule "740066"]
+	path = 740066
+	url = https://github.com/WardBeckSystems/CONSOLE.740066.git
+[submodule "740071"]
+	path = 740071
+	url = https://github.com/WardBeckSystems/CONSOLE.740071.git
+[submodule "740075"]
+	path = 740075
+	url = https://github.com/WardBeckSystems/CONSOLE.740075.git
+[submodule "740076"]
+	path = 740076
+	url = https://github.com/WardBeckSystems/CONSOLE.740076.git
+[submodule "740083"]
+	path = 740083
+	url = https://github.com/WardBeckSystems/CONSOLE.740083.git
+[submodule "740097"]
+	path = 740097
+	url = https://github.com/WardBeckSystems/CONSOLE.740097.git
+[submodule "750015"]
+	path = 750015
+	url = https://github.com/WardBeckSystems/CONSOLE.750015.git
+[submodule "750024"]
+	path = 750024
+	url = https://github.com/WardBeckSystems/CONSOLE.750024.git
+[submodule "750046"]
+	path = 750046
+	url = https://github.com/WardBeckSystems/CONSOLE.750046.git
+[submodule "750056"]
+	path = 750056
+	url = https://github.com/WardBeckSystems/CONSOLE.750056.git
+[submodule "760019"]
+	path = 760019
+	url = https://github.com/WardBeckSystems/CONSOLE.760019.git
+[submodule "760036"]
+	path = 760036
+	url = https://github.com/WardBeckSystems/CONSOLE.760036.git
+[submodule "760042 - Mobile Audio Console"]
+	path = 760042 - Mobile Audio Console
+	url = https://github.com/WardBeckSystems/CONSOLE.760042-Mobile-Audio-Console.git
+[submodule "760045 - CFTO"]
+	path = 760045 - CFTO
+	url = https://github.com/WardBeckSystems/CONSOLE.760045-CFTO.git
+[submodule "770012 - 04-002 L2042 layout iss 5"]
+	path = 770012 - 04-002 L2042 layout iss 5
+	url = https://github.com/WardBeckSystems/CONSOLE.770012-04-002-L2042-layout-iss-5.git
+[submodule "770024"]
+	path = 770024
+	url = https://github.com/WardBeckSystems/CONSOLE.770024.git
+[submodule "770038 - 04-001 L3242 layout iss 1"]
+	path = 770038 - 04-001 L3242 layout iss 1
+	url = https://github.com/WardBeckSystems/CONSOLE.770038-04-001-L3242-layout-iss-1.git
+[submodule "780035 - 04-002 L3242A layout iss 1"]
+	path = 780035 - 04-002 L3242A layout iss 1
+	url = https://github.com/WardBeckSystems/CONSOLE.780035-04-002-L3242A-layout-iss-1.git
+[submodule "780050 - 04-002 L2042A layout"]
+	path = 780050 - 04-002 L2042A layout
+	url = https://github.com/WardBeckSystems/CONSOLE.780050-04-002-L2042A-layout.git
+[submodule "790236 - Maryland L3242A"]
+	path = 790236 - Maryland L3242A
+	url = https://github.com/WardBeckSystems/CONSOLE.790236-Maryland-L3242A.git
+[submodule "800278"]
+	path = 800278
+	url = https://github.com/WardBeckSystems/CONSOLE.800278.git
+[submodule "800595"]
+	path = 800595
+	url = https://github.com/WardBeckSystems/CONSOLE.800595.git
+[submodule "802 console (8x2)"]
+	path = 802 console (8x2)
+	url = https://github.com/WardBeckSystems/CONSOLE.802-console-8x2.git
+[submodule "820321"]
+	path = 820321
+	url = https://github.com/WardBeckSystems/CONSOLE.820321.git
+[submodule "820322 - Console"]
+	path = 820322 - Console
+	url = https://github.com/WardBeckSystems/CONSOLE.820322-Console.git
+[submodule "830132 - CFBK RADIO HUNTSVILLE - R1000 RADIO CONSOLE"]
+	path = 830132 - CFBK RADIO HUNTSVILLE - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.830132-CFBK-RADIO-HUNTSVILLE-R1000-RADIO-CONSOLE.git
+[submodule "840300"]
+	path = 840300
+	url = https://github.com/WardBeckSystems/CONSOLE.840300.git
+[submodule "850450"]
+	path = 850450
+	url = https://github.com/WardBeckSystems/CONSOLE.850450.git
+[submodule "851052"]
+	path = 851052
+	url = https://github.com/WardBeckSystems/CONSOLE.851052.git
+[submodule "860401 - RNZ WELLINGTON - R1400 RADIO CONSOLE"]
+	path = 860401 - RNZ WELLINGTON - R1400 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.860401-RNZ-WELLINGTON-R1400-RADIO-CONSOLE.git
+[submodule "860601 - WIOD-WAIA - PRODUCTION CONSOLE"]
+	path = 860601 - WIOD-WAIA - PRODUCTION CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.860601-WIOD-WAIA-PRODUCTION-CONSOLE.git
+[submodule "860715 - TURNER BROADCASTING SYSTEM - MICROPHONE PREAMPLIFIER ASSEMBLY"]
+	path = 860715 - TURNER BROADCASTING SYSTEM - MICROPHONE PREAMPLIFIER ASSEMBLY
+	url = https://github.com/WardBeckSystems/CONSOLE.860715-TURNER-BROADCASTING-SYSTEM-MICROPHONE-PREAMPLIFIER-ASSEMBLY.git
+[submodule "860718 - CNN - MICROPHONE PREAMPLIFIER ASSEMBLY"]
+	path = 860718 - CNN - MICROPHONE PREAMPLIFIER ASSEMBLY
+	url = https://github.com/WardBeckSystems/CONSOLE.860718-CNN-MICROPHONE-PREAMPLIFIER-ASSEMBLY.git
+[submodule "870131 - CFBK RADIO HUNTSVILLE - R1400 RADIO CONSOLE"]
+	path = 870131 - CFBK RADIO HUNTSVILLE - R1400 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870131-CFBK-RADIO-HUNTSVILLE-R1400-RADIO-CONSOLE.git
+[submodule "870132 - CFBK RADIO HUNTSVILLE - R1000 RADIO CONSOLE"]
+	path = 870132 - CFBK RADIO HUNTSVILLE - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870132-CFBK-RADIO-HUNTSVILLE-R1000-RADIO-CONSOLE.git
+[submodule "870135 - CJCL RADIO - R2200 MCR CONSOLE"]
+	path = 870135 - CJCL RADIO - R2200 MCR CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870135-CJCL-RADIO-R2200-MCR-CONSOLE.git
+[submodule "870136 - CJCL RADIO - R2200 PRODUCTION 1 CONSOLE"]
+	path = 870136 - CJCL RADIO - R2200 PRODUCTION 1 CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870136-CJCL-RADIO-R2200-PRODUCTION-1-CONSOLE.git
+[submodule "870137 - TELEMEDIA BROADCAST SYSTEM - R2200 RADIO CONSOLE"]
+	path = 870137 - TELEMEDIA BROADCAST SYSTEM - R2200 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870137-TELEMEDIA-BROADCAST-SYSTEM-R2200-RADIO-CONSOLE.git
+[submodule "870147 - ADOLPH COORS COMPANY - CUSTOM R600 RADIO CONSOLE"]
+	path = 870147 - ADOLPH COORS COMPANY - CUSTOM R600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870147-ADOLPH-COORS-COMPANY-CUSTOM-R600-RADIO-CONSOLE.git
+[submodule "870155 - CKNM-FM - R1000 RADIO CONSOLE"]
+	path = 870155 - CKNM-FM - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870155-CKNM-FM-R1000-RADIO-CONSOLE.git
+[submodule "870197 - CKBI TELEVISION - R600 RADIO CONSOLE"]
+	path = 870197 - CKBI TELEVISION - R600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870197-CKBI-TELEVISION-R600-RADIO-CONSOLE.git
+[submodule "870374 - CKPR RADIO - R1000 RADIO CONSOLE"]
+	path = 870374 - CKPR RADIO - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870374-CKPR-RADIO-R1000-RADIO-CONSOLE.git
+[submodule "870412 - RNZ-WELLINGTON - R2200 RADIO CONSOLE"]
+	path = 870412 - RNZ-WELLINGTON - R2200 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870412-RNZ-WELLINGTON-R2200-RADIO-CONSOLE.git
+[submodule "870504 - WPLN RADIO NASHVILLE - CUSTOM R2200 RADIO CONSOLE"]
+	path = 870504 - WPLN RADIO NASHVILLE - CUSTOM R2200 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870504-WPLN-RADIO-NASHVILLE-CUSTOM-R2200-RADIO-CONSOLE.git
+[submodule "870555 - WOI FM - R2200 RADIO CONSOLE"]
+	path = 870555 - WOI FM - R2200 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870555-WOI-FM-R2200-RADIO-CONSOLE.git
+[submodule "870642 - CHXL - R1000 RADIO CONSOLE"]
+	path = 870642 - CHXL - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870642-CHXL-R1000-RADIO-CONSOLE.git
+[submodule "870643 - TELEMEDIA BROADCASTING SYSTEMS - R1000 RADIO CONSOLE"]
+	path = 870643 - TELEMEDIA BROADCASTING SYSTEMS - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870643-TELEMEDIA-BROADCASTING-SYSTEMS-R1000-RADIO-CONSOLE.git
+[submodule "870648 - CING-FM - R2200 RADIO CONSOLE"]
+	path = 870648 - CING-FM - R2200 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870648-CING-FM-R2200-RADIO-CONSOLE.git
+[submodule "870750 - RNZ-WELLINGTON - R200 RADIO CONSOLE"]
+	path = 870750 - RNZ-WELLINGTON - R200 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870750-RNZ-WELLINGTON-R200-RADIO-CONSOLE.git
+[submodule "870782 - WTOP RADIO - ANNOUNCE CONSOLE"]
+	path = 870782 - WTOP RADIO - ANNOUNCE CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870782-WTOP-RADIO-ANNOUNCE-CONSOLE.git
+[submodule "870785 - WTOP RADIO - PRODUCTION CONSOLE"]
+	path = 870785 - WTOP RADIO - PRODUCTION CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870785-WTOP-RADIO-PRODUCTION-CONSOLE.git
+[submodule "870860 - KDKA RADIO - R1000 NEWS PRODUCTION CONSOLE"]
+	path = 870860 - KDKA RADIO - R1000 NEWS PRODUCTION CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870860-KDKA-RADIO-R1000-NEWS-PRODUCTION-CONSOLE.git
+[submodule "870936 - WKIS - R1000 EXPANDER RADIO CONSOLE"]
+	path = 870936 - WKIS - R1000 EXPANDER RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870936-WKIS-R1000-EXPANDER-RADIO-CONSOLE.git
+[submodule "870952 - WBZ RADIO - STUDIO B CONSOLE"]
+	path = 870952 - WBZ RADIO - STUDIO B CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.870952-WBZ-RADIO-STUDIO-B-CONSOLE.git
+[submodule "880000"]
+	path = 880000
+	url = https://github.com/WardBeckSystems/CONSOLE.880000.git
+[submodule "880042 - WSIX AM NASHVILLE - CUSTOM RADIO RADIO CONSOLE"]
+	path = 880042 - WSIX AM NASHVILLE - CUSTOM RADIO RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.880042-WSIX-AM-NASHVILLE-CUSTOM-RADIO-RADIO-CONSOLE.git
+[submodule "880063 - CKTY 2TK - CUSTOM RADIO CONSOLE"]
+	path = 880063 - CKTY 2TK - CUSTOM RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.880063-CKTY-2TK-CUSTOM-RADIO-CONSOLE.git
+[submodule "880079 - CHNS-CHFX - R2200 PRODUCTION 1 RADIO CONSOLE"]
+	path = 880079 - CHNS-CHFX - R2200 PRODUCTION 1 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.880079-CHNS-CHFX-R2200-PRODUCTION-1-RADIO-CONSOLE.git
+[submodule "880096 - CHXL - R1000 RADIO CONSOLE"]
+	path = 880096 - CHXL - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.880096-CHXL-R1000-RADIO-CONSOLE.git
+[submodule "880097 - SENECA COLLEGE - R1000 RADIO CONSOLE"]
+	path = 880097 - SENECA COLLEGE - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.880097-SENECA-COLLEGE-R1000-RADIO-CONSOLE.git
+[submodule "880134 - CFTO ST"]
+	path = 880134 - CFTO ST
+	url = https://github.com/WardBeckSystems/CONSOLE.880134-CFTO-ST.git
+[submodule "880238 - VIDEO TELECOM INTERNATIONAL - R1400 RADIO CONSOLE"]
+	path = 880238 - VIDEO TELECOM INTERNATIONAL - R1400 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.880238-VIDEO-TELECOM-INTERNATIONAL-R1400-RADIO-CONSOLE.git
+[submodule "880273 - WXEL-FM - CUSTOM R1400-18 RADIO CONSOLE"]
+	path = 880273 - WXEL-FM - CUSTOM R1400-18 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.880273-WXEL-FM-CUSTOM-R1400-18-RADIO-CONSOLE.git
+[submodule "880391 - 2 DAY-FM SYDNEY - R2200 RADIO CONSOLES"]
+	path = 880391 - 2 DAY-FM SYDNEY - R2200 RADIO CONSOLES
+	url = https://github.com/WardBeckSystems/CONSOLE.880391-2-DAY-FM-SYDNEY-R2200-RADIO-CONSOLES.git
+[submodule "880400"]
+	path = 880400
+	url = https://github.com/WardBeckSystems/CONSOLE.880400.git
+[submodule "880651 - TVO M1204B"]
+	path = 880651 - TVO M1204B
+	url = https://github.com/WardBeckSystems/CONSOLE.880651-TVO-M1204B.git
+[submodule "890220 - TELEMEDIA - R1600 RADIO CONSOLE"]
+	path = 890220 - TELEMEDIA - R1600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890220-TELEMEDIA-R1600-RADIO-CONSOLE.git
+[submodule "890354"]
+	path = 890354
+	url = https://github.com/WardBeckSystems/CONSOLE.890354.git
+[submodule "890371 - WMAQ RADIO ON AIR _M_ - CUSTOM R1000 RADIO CONSOLE"]
+	path = 890371 - WMAQ RADIO ON AIR _M_ - CUSTOM R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890371-WMAQ-RADIO-ON-AIR-_M_-CUSTOM-R1000-RADIO-CONSOLE.git
+[submodule "890372 - WMAQ RADIO ON AIR STUDIO A - R1000 RADIO CONSOLE"]
+	path = 890372 - WMAQ RADIO ON AIR STUDIO A - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890372-WMAQ-RADIO-ON-AIR-STUDIO-A-R1000-RADIO-CONSOLE.git
+[submodule "890373 - WMAQ RADIO ON AIR STUDIO Q - R1000 RADIO CONSOLE"]
+	path = 890373 - WMAQ RADIO ON AIR STUDIO Q - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890373-WMAQ-RADIO-ON-AIR-STUDIO-Q-R1000-RADIO-CONSOLE.git
+[submodule "890374 - WMAQ - EDIT BOOTH _1 CUSTOM R1000 RADIO CONSOLE"]
+	path = 890374 - WMAQ - EDIT BOOTH _1 CUSTOM R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890374-WMAQ-EDIT-BOOTH-_1-CUSTOM-R1000-RADIO-CONSOLE.git
+[submodule "890376 - WMAQ - EDIT BOOTH _4 CUSTOM R1000 RADIO CONSOLE"]
+	path = 890376 - WMAQ - EDIT BOOTH _4 CUSTOM R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890376-WMAQ-EDIT-BOOTH-_4-CUSTOM-R1000-RADIO-CONSOLE.git
+[submodule "890378 - WMAQ RADIO NPA NORTH - CUSTOM R600 RADIO CONSOLE"]
+	path = 890378 - WMAQ RADIO NPA NORTH - CUSTOM R600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890378-WMAQ-RADIO-NPA-NORTH-CUSTOM-R600-RADIO-CONSOLE.git
+[submodule "890379 - WMAQ RADIO NPA SOUTH - CUSTOM R600 RADIO CONSOLE"]
+	path = 890379 - WMAQ RADIO NPA SOUTH - CUSTOM R600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890379-WMAQ-RADIO-NPA-SOUTH-CUSTOM-R600-RADIO-CONSOLE.git
+[submodule "890380 - WMAQ RADIO PRODUCTION STUDIO _W_ - CUSTOM R2200 RADIO CONSOLE"]
+	path = 890380 - WMAQ RADIO PRODUCTION STUDIO _W_ - CUSTOM R2200 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890380-WMAQ-RADIO-PRODUCTION-STUDIO-_W_-CUSTOM-R2200-RADIO-CONSOLE.git
+[submodule "890381 - WMAQ RADIO - CUSTOM PRODUCTION TURRET"]
+	path = 890381 - WMAQ RADIO - CUSTOM PRODUCTION TURRET
+	url = https://github.com/WardBeckSystems/CONSOLE.890381-WMAQ-RADIO-CUSTOM-PRODUCTION-TURRET.git
+[submodule "890393 - CKCW MONCTON - R1400 RADIO CONSOLE"]
+	path = 890393 - CKCW MONCTON - R1400 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890393-CKCW-MONCTON-R1400-RADIO-CONSOLE.git
+[submodule "890640 - 3MMM RADIO MELBOURNE - R1000 RADIO CONSOLE"]
+	path = 890640 - 3MMM RADIO MELBOURNE - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890640-3MMM-RADIO-MELBOURNE-R1000-RADIO-CONSOLE.git
+[submodule "890641 - KQZY - R1000 RADIO CONSOLE"]
+	path = 890641 - KQZY - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890641-KQZY-R1000-RADIO-CONSOLE.git
+[submodule "890679 - CKBC - R1600 RADIO CONSOLE"]
+	path = 890679 - CKBC - R1600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890679-CKBC-R1600-RADIO-CONSOLE.git
+[submodule "890680 - CKBC - R1600 RADIO CONSOLE"]
+	path = 890680 - CKBC - R1600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.890680-CKBC-R1600-RADIO-CONSOLE.git
+[submodule "890801 - 3MMM RADIO MELBOURNE - R2200 RADIO CONSOLES"]
+	path = 890801 - 3MMM RADIO MELBOURNE - R2200 RADIO CONSOLES
+	url = https://github.com/WardBeckSystems/CONSOLE.890801-3MMM-RADIO-MELBOURNE-R2200-RADIO-CONSOLES.git
+[submodule "893047"]
+	path = 893047
+	url = https://github.com/WardBeckSystems/CONSOLE.893047.git
+[submodule "900052 - WMAQ RADIO - CUSTOM SWR-PGM MIXER"]
+	path = 900052 - WMAQ RADIO - CUSTOM SWR-PGM MIXER
+	url = https://github.com/WardBeckSystems/CONSOLE.900052-WMAQ-RADIO-CUSTOM-SWR-PGM-MIXER.git
+[submodule "900180 - WBZ RADIO - R1000 RADIO CONSOLE"]
+	path = 900180 - WBZ RADIO - R1000 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.900180-WBZ-RADIO-R1000-RADIO-CONSOLE.git
+[submodule "900310 - CUSTOM R600 RADIO CONSOLE"]
+	path = 900310 - CUSTOM R600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.900310-CUSTOM-R600-RADIO-CONSOLE.git
+[submodule "900416 - KFBK-KAER"]
+	path = 900416 - KFBK-KAER
+	url = https://github.com/WardBeckSystems/CONSOLE.900416-KFBK-KAER.git
+[submodule "900438 - CHIN Radio"]
+	path = 900438 - CHIN Radio
+	url = https://github.com/WardBeckSystems/CONSOLE.900438-CHIN-Radio.git
+[submodule "900573"]
+	path = 900573
+	url = https://github.com/WardBeckSystems/CONSOLE.900573.git
+[submodule "910034 - CJCL - CUSTOM R600 RADIO CONSOLE"]
+	path = 910034 - CJCL - CUSTOM R600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.910034-CJCL-CUSTOM-R600-RADIO-CONSOLE.git
+[submodule "910044 - NBC"]
+	path = 910044 - NBC
+	url = https://github.com/WardBeckSystems/CONSOLE.910044-NBC.git
+[submodule "910071 - CKNX RADIO - R1600 RADIO CONSOLE"]
+	path = 910071 - CKNX RADIO - R1600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.910071-CKNX-RADIO-R1600-RADIO-CONSOLE.git
+[submodule "910199 - WCAL RADIO - R600 RADIO CONSOLE"]
+	path = 910199 - WCAL RADIO - R600 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.910199-WCAL-RADIO-R600-RADIO-CONSOLE.git
+[submodule "910481 - CHTZ RADIO - R2200 RADIO CONSOLE"]
+	path = 910481 - CHTZ RADIO - R2200 RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.910481-CHTZ-RADIO-R2200-RADIO-CONSOLE.git
+[submodule "920004"]
+	path = 920004
+	url = https://github.com/WardBeckSystems/CONSOLE.920004.git
+[submodule "920005"]
+	path = 920005
+	url = https://github.com/WardBeckSystems/CONSOLE.920005.git
+[submodule "920006"]
+	path = 920006
+	url = https://github.com/WardBeckSystems/CONSOLE.920006.git
+[submodule "920009"]
+	path = 920009
+	url = https://github.com/WardBeckSystems/CONSOLE.920009.git
+[submodule "920010"]
+	path = 920010
+	url = https://github.com/WardBeckSystems/CONSOLE.920010.git
+[submodule "920063 - KRSR Radio"]
+	path = 920063 - KRSR Radio
+	url = https://github.com/WardBeckSystems/CONSOLE.920063-KRSR-Radio.git
+[submodule "920150 - WLYF-WMRZ"]
+	path = 920150 - WLYF-WMRZ
+	url = https://github.com/WardBeckSystems/CONSOLE.920150-WLYF-WMRZ.git
+[submodule "920170 - CHYM-CKGL"]
+	path = 920170 - CHYM-CKGL
+	url = https://github.com/WardBeckSystems/CONSOLE.920170-CHYM-CKGL.git
+[submodule "920216"]
+	path = 920216
+	url = https://github.com/WardBeckSystems/CONSOLE.920216.git
+[submodule "920306 - CJMJ-FM"]
+	path = 920306 - CJMJ-FM
+	url = https://github.com/WardBeckSystems/CONSOLE.920306-CJMJ-FM.git
+[submodule "920383 - WOWF"]
+	path = 920383 - WOWF
+	url = https://github.com/WardBeckSystems/CONSOLE.920383-WOWF.git
+[submodule "920384"]
+	path = 920384
+	url = https://github.com/WardBeckSystems/CONSOLE.920384.git
+[submodule "920477 - Telemedia"]
+	path = 920477 - Telemedia
+	url = https://github.com/WardBeckSystems/CONSOLE.920477-Telemedia.git
+[submodule "930021 - TTC"]
+	path = 930021 - TTC
+	url = https://github.com/WardBeckSystems/CONSOLE.930021-TTC.git
+[submodule "930031"]
+	path = 930031
+	url = https://github.com/WardBeckSystems/CONSOLE.930031.git
+[submodule "930038"]
+	path = 930038
+	url = https://github.com/WardBeckSystems/CONSOLE.930038.git
+[submodule "930039 - CBC"]
+	path = 930039 - CBC
+	url = https://github.com/WardBeckSystems/CONSOLE.930039-CBC.git
+[submodule "930047 - MOVING PICTURES - TVNZ"]
+	path = 930047 - MOVING PICTURES - TVNZ
+	url = https://github.com/WardBeckSystems/CONSOLE.930047-MOVING-PICTURES-TVNZ.git
+[submodule "930049"]
+	path = 930049
+	url = https://github.com/WardBeckSystems/CONSOLE.930049.git
+[submodule "930177 - TORONTO BROADCAST CENTRE"]
+	path = 930177 - TORONTO BROADCAST CENTRE
+	url = https://github.com/WardBeckSystems/CONSOLE.930177-TORONTO-BROADCAST-CENTRE.git
+[submodule "930188 - ST. OLAF COLLEGE"]
+	path = 930188 - ST. OLAF COLLEGE
+	url = https://github.com/WardBeckSystems/CONSOLE.930188-ST.-OLAF-COLLEGE.git
+[submodule "930233"]
+	path = 930233
+	url = https://github.com/WardBeckSystems/CONSOLE.930233.git
+[submodule "930351"]
+	path = 930351
+	url = https://github.com/WardBeckSystems/CONSOLE.930351.git
+[submodule "940021 - GLEN GOULD STUDIO"]
+	path = 940021 - GLEN GOULD STUDIO
+	url = https://github.com/WardBeckSystems/CONSOLE.940021-GLEN-GOULD-STUDIO.git
+[submodule "940031 - CENTENNIAL COLLEGE"]
+	path = 940031 - CENTENNIAL COLLEGE
+	url = https://github.com/WardBeckSystems/CONSOLE.940031-CENTENNIAL-COLLEGE.git
+[submodule "940038"]
+	path = 940038
+	url = https://github.com/WardBeckSystems/CONSOLE.940038.git
+[submodule "940052"]
+	path = 940052
+	url = https://github.com/WardBeckSystems/CONSOLE.940052.git
+[submodule "940054"]
+	path = 940054
+	url = https://github.com/WardBeckSystems/CONSOLE.940054.git
+[submodule "940063 - CBC REGINA"]
+	path = 940063 - CBC REGINA
+	url = https://github.com/WardBeckSystems/CONSOLE.940063-CBC-REGINA.git
+[submodule "940064 - WBZ Boston"]
+	path = 940064 - WBZ Boston
+	url = https://github.com/WardBeckSystems/CONSOLE.940064-WBZ-Boston.git
+[submodule "940068"]
+	path = 940068
+	url = https://github.com/WardBeckSystems/CONSOLE.940068.git
+[submodule "940114"]
+	path = 940114
+	url = https://github.com/WardBeckSystems/CONSOLE.940114.git
+[submodule "940117"]
+	path = 940117
+	url = https://github.com/WardBeckSystems/CONSOLE.940117.git
+[submodule "940145"]
+	path = 940145
+	url = https://github.com/WardBeckSystems/CONSOLE.940145.git
+[submodule "940153 - RENAISSANCE MKI STEREO AUDIO CONSOLE"]
+	path = 940153 - RENAISSANCE MKI STEREO AUDIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.940153-RENAISSANCE-MKI-STEREO-AUDIO-CONSOLE.git
+[submodule "940177"]
+	path = 940177
+	url = https://github.com/WardBeckSystems/CONSOLE.940177.git
+[submodule "940184 - GLENN GOULD STUDIO"]
+	path = 940184 - GLENN GOULD STUDIO
+	url = https://github.com/WardBeckSystems/CONSOLE.940184-GLENN-GOULD-STUDIO.git
+[submodule "940224"]
+	path = 940224
+	url = https://github.com/WardBeckSystems/CONSOLE.940224.git
+[submodule "940238 - CKNW"]
+	path = 940238 - CKNW
+	url = https://github.com/WardBeckSystems/CONSOLE.940238-CKNW.git
+[submodule "940248 - CENTENNIAL COLLEGE"]
+	path = 940248 - CENTENNIAL COLLEGE
+	url = https://github.com/WardBeckSystems/CONSOLE.940248-CENTENNIAL-COLLEGE.git
+[submodule "940305 - Telemedia Sudbury"]
+	path = 940305 - Telemedia Sudbury
+	url = https://github.com/WardBeckSystems/CONSOLE.940305-Telemedia-Sudbury.git
+[submodule "940332"]
+	path = 940332
+	url = https://github.com/WardBeckSystems/CONSOLE.940332.git
+[submodule "940333 - CFTR"]
+	path = 940333 - CFTR
+	url = https://github.com/WardBeckSystems/CONSOLE.940333-CFTR.git
+[submodule "940334"]
+	path = 940334
+	url = https://github.com/WardBeckSystems/CONSOLE.940334.git
+[submodule "940335 - CHFI"]
+	path = 940335 - CHFI
+	url = https://github.com/WardBeckSystems/CONSOLE.940335-CHFI.git
+[submodule "940350"]
+	path = 940350
+	url = https://github.com/WardBeckSystems/CONSOLE.940350.git
+[submodule "940351 - Telemedia Network Radio"]
+	path = 940351 - Telemedia Network Radio
+	url = https://github.com/WardBeckSystems/CONSOLE.940351-Telemedia-Network-Radio.git
+[submodule "940356 - CBC"]
+	path = 940356 - CBC
+	url = https://github.com/WardBeckSystems/CONSOLE.940356-CBC.git
+[submodule "940376 - CKWX Radio"]
+	path = 940376 - CKWX Radio
+	url = https://github.com/WardBeckSystems/CONSOLE.940376-CKWX-Radio.git
+[submodule "940410"]
+	path = 940410
+	url = https://github.com/WardBeckSystems/CONSOLE.940410.git
+[submodule "940444 - WBZ Boston"]
+	path = 940444 - WBZ Boston
+	url = https://github.com/WardBeckSystems/CONSOLE.940444-WBZ-Boston.git
+[submodule "940446"]
+	path = 940446
+	url = https://github.com/WardBeckSystems/CONSOLE.940446.git
+[submodule "940447"]
+	path = 940447
+	url = https://github.com/WardBeckSystems/CONSOLE.940447.git
+[submodule "940448"]
+	path = 940448
+	url = https://github.com/WardBeckSystems/CONSOLE.940448.git
+[submodule "940449 - WBZ Boston Radio Control Turrets Project No"]
+	path = 940449 - WBZ Boston Radio Control Turrets Project No
+	url = https://github.com/WardBeckSystems/CONSOLE.940449-WBZ-Boston-Radio-Control-Turrets-Project-No.git
+[submodule "950009 - CBC - RENAISSANCE MKII STEREO AUDIO CONSOLE"]
+	path = 950009 - CBC - RENAISSANCE MKII STEREO AUDIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.950009-CBC-RENAISSANCE-MKII-STEREO-AUDIO-CONSOLE.git
+[submodule "950012"]
+	path = 950012
+	url = https://github.com/WardBeckSystems/CONSOLE.950012.git
+[submodule "950015"]
+	path = 950015
+	url = https://github.com/WardBeckSystems/CONSOLE.950015.git
+[submodule "950023 - CJAD"]
+	path = 950023 - CJAD
+	url = https://github.com/WardBeckSystems/CONSOLE.950023-CJAD.git
+[submodule "950024"]
+	path = 950024
+	url = https://github.com/WardBeckSystems/CONSOLE.950024.git
+[submodule "950033"]
+	path = 950033
+	url = https://github.com/WardBeckSystems/CONSOLE.950033.git
+[submodule "950069 - CBc Toronto Machine and Logo Control Panel"]
+	path = 950069 - CBc Toronto Machine and Logo Control Panel
+	url = https://github.com/WardBeckSystems/CONSOLE.950069-CBc-Toronto-Machine-and-Logo-Control-Panel.git
+[submodule "950089 - SHAW RADIO - RENAISSANCE MKII STEREO AUDIO CONSOLE"]
+	path = 950089 - SHAW RADIO - RENAISSANCE MKII STEREO AUDIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.950089-SHAW-RADIO-RENAISSANCE-MKII-STEREO-AUDIO-CONSOLE.git
+[submodule "950144"]
+	path = 950144
+	url = https://github.com/WardBeckSystems/CONSOLE.950144.git
+[submodule "950177"]
+	path = 950177
+	url = https://github.com/WardBeckSystems/CONSOLE.950177.git
+[submodule "950190"]
+	path = 950190
+	url = https://github.com/WardBeckSystems/CONSOLE.950190.git
+[submodule "950208"]
+	path = 950208
+	url = https://github.com/WardBeckSystems/CONSOLE.950208.git
+[submodule "950224"]
+	path = 950224
+	url = https://github.com/WardBeckSystems/CONSOLE.950224.git
+[submodule "950225"]
+	path = 950225
+	url = https://github.com/WardBeckSystems/CONSOLE.950225.git
+[submodule "950250"]
+	path = 950250
+	url = https://github.com/WardBeckSystems/CONSOLE.950250.git
+[submodule "950272 - TTC"]
+	path = 950272 - TTC
+	url = https://github.com/WardBeckSystems/CONSOLE.950272-TTC.git
+[submodule "950351"]
+	path = 950351
+	url = https://github.com/WardBeckSystems/CONSOLE.950351.git
+[submodule "950361"]
+	path = 950361
+	url = https://github.com/WardBeckSystems/CONSOLE.950361.git
+[submodule "950362"]
+	path = 950362
+	url = https://github.com/WardBeckSystems/CONSOLE.950362.git
+[submodule "950410 - CBC MONTREAL CUSTOM UTILITY AMPLIFIER"]
+	path = 950410 - CBC MONTREAL CUSTOM UTILITY AMPLIFIER
+	url = https://github.com/WardBeckSystems/CONSOLE.950410-CBC-MONTREAL-CUSTOM-UTILITY-AMPLIFIER.git
+[submodule "960002 - CFNY"]
+	path = 960002 - CFNY
+	url = https://github.com/WardBeckSystems/CONSOLE.960002-CFNY.git
+[submodule "960004"]
+	path = 960004
+	url = https://github.com/WardBeckSystems/CONSOLE.960004.git
+[submodule "960010"]
+	path = 960010
+	url = https://github.com/WardBeckSystems/CONSOLE.960010.git
+[submodule "960017"]
+	path = 960017
+	url = https://github.com/WardBeckSystems/CONSOLE.960017.git
+[submodule "960019"]
+	path = 960019
+	url = https://github.com/WardBeckSystems/CONSOLE.960019.git
+[submodule "960043"]
+	path = 960043
+	url = https://github.com/WardBeckSystems/CONSOLE.960043.git
+[submodule "960077"]
+	path = 960077
+	url = https://github.com/WardBeckSystems/CONSOLE.960077.git
+[submodule "960121"]
+	path = 960121
+	url = https://github.com/WardBeckSystems/CONSOLE.960121.git
+[submodule "960140"]
+	path = 960140
+	url = https://github.com/WardBeckSystems/CONSOLE.960140.git
+[submodule "960162 - CJCB RADIO - RENAISSANCE MKII RADIO CONSOLE"]
+	path = 960162 - CJCB RADIO - RENAISSANCE MKII RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.960162-CJCB-RADIO-RENAISSANCE-MKII-RADIO-CONSOLE.git
+[submodule "960188 - CIMF RADIO - RENAISSANCE MKIII RADIO CONSOLE"]
+	path = 960188 - CIMF RADIO - RENAISSANCE MKIII RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.960188-CIMF-RADIO-RENAISSANCE-MKIII-RADIO-CONSOLE.git
+[submodule "960191"]
+	path = 960191
+	url = https://github.com/WardBeckSystems/CONSOLE.960191.git
+[submodule "960195 - CBC"]
+	path = 960195 - CBC
+	url = https://github.com/WardBeckSystems/CONSOLE.960195-CBC.git
+[submodule "960196"]
+	path = 960196
+	url = https://github.com/WardBeckSystems/CONSOLE.960196.git
+[submodule "960208"]
+	path = 960208
+	url = https://github.com/WardBeckSystems/CONSOLE.960208.git
+[submodule "960243"]
+	path = 960243
+	url = https://github.com/WardBeckSystems/CONSOLE.960243.git
+[submodule "960244"]
+	path = 960244
+	url = https://github.com/WardBeckSystems/CONSOLE.960244.git
+[submodule "960296 - CBC REGINA"]
+	path = 960296 - CBC REGINA
+	url = https://github.com/WardBeckSystems/CONSOLE.960296-CBC-REGINA.git
+[submodule "960366"]
+	path = 960366
+	url = https://github.com/WardBeckSystems/CONSOLE.960366.git
+[submodule "960370 - TORONTO CHINESE RADIO - RENAISSANCE MKII RADIO CONSOLE"]
+	path = 960370 - TORONTO CHINESE RADIO - RENAISSANCE MKII RADIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.960370-TORONTO-CHINESE-RADIO-RENAISSANCE-MKII-RADIO-CONSOLE.git
+[submodule "960525"]
+	path = 960525
+	url = https://github.com/WardBeckSystems/CONSOLE.960525.git
+[submodule "970004 - NEW ZEALAND PUBLIC RADIO RNZI 'A' - RENAISSANCE MKII STEREO AUDIO CONSOLE"]
+	path = 970004 - NEW ZEALAND PUBLIC RADIO RNZI 'A' - RENAISSANCE MKII STEREO AUDIO CONSOLE
+	url = https://github.com/WardBeckSystems/CONSOLE.970004-NEW-ZEALAND-PUBLIC-RADIO-RNZI-A-RENAISSANCE-MKII-STEREO-AUDIO-CONSOLE.git
+[submodule "970029 - ONTARIO JOCKEY CLUB CUSTOM CONTROL PANEL"]
+	path = 970029 - ONTARIO JOCKEY CLUB CUSTOM CONTROL PANEL
+	url = https://github.com/WardBeckSystems/CONSOLE.970029-ONTARIO-JOCKEY-CLUB-CUSTOM-CONTROL-PANEL.git
+[submodule "970177 - CBC"]
+	path = 970177 - CBC
+	url = https://github.com/WardBeckSystems/CONSOLE.970177-CBC.git
+[submodule "970245"]
+	path = 970245
+	url = https://github.com/WardBeckSystems/CONSOLE.970245.git
+[submodule "980032 - 12-channel-monitor-mixer"]
+	path = 980032 - 12-channel-monitor-mixer
+	url = https://github.com/WardBeckSystems/CONSOLE.980032-12-channel-monitor-mixer.git
+[submodule "ABC Hollywood - TV production console"]
+	path = ABC Hollywood - TV production console
+	url = https://github.com/WardBeckSystems/CONSOLE.ABC-Hollywood-TV-production-console.git
+[submodule "Antoinette - WBSps project"]
+	path = Antoinette - WBSps project
+	url = https://github.com/WardBeckSystems/CONSOLE.Antoinette-WBSps-project.git
+[submodule "Ash and Wood console"]
+	path = Ash and Wood console
+	url = https://github.com/WardBeckSystems/CONSOLE.Ash-and-Wood-console.git
+[submodule "Bravo Audio - MuchMusic ST console"]
+	path = Bravo Audio - MuchMusic ST console
+	url = https://github.com/WardBeckSystems/CONSOLE.Bravo-Audio-MuchMusic-ST-console.git
+[submodule "CBC automated network switching system"]
+	path = CBC automated network switching system
+	url = https://github.com/WardBeckSystems/CONSOLE.CBC-automated-network-switching-system.git
+[submodule "CFQC - L2042 Mixing Console"]
+	path = CFQC - L2042 Mixing Console
+	url = https://github.com/WardBeckSystems/CONSOLE.CFQC-L2042-Mixing-Console.git
+[submodule "Film consoles"]
+	path = Film consoles
+	url = https://github.com/WardBeckSystems/CONSOLE.Film-consoles.git
+[submodule "J Fong at console (brochure)"]
+	path = J Fong at console (brochure)
+	url = https://github.com/WardBeckSystems/CONSOLE.J-Fong-at-console-brochure.git
+[submodule "KWWL New Orleans"]
+	path = KWWL New Orleans
+	url = https://github.com/WardBeckSystems/CONSOLE.KWWL-New-Orleans.git
+[submodule "L1202A (model)"]
+	path = L1202A (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.L1202A.git
+[submodule "L2042 (model)"]
+	path = L2042 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.L2042.git
+[submodule "L2484 (model)"]
+	path = L2484 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.L2484.git
+[submodule "L2642 (model)"]
+	path = L2642 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.L2642.git
+[submodule "L3242 (model)"]
+	path = L3242 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.L3242.git
+[submodule "M1002 (model)"]
+	path = M1002 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M1002.git
+[submodule "M1022 (model)"]
+	path = M1022 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M1022.git
+[submodule "M1025 (model)"]
+	path = M1025 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M1025.git
+[submodule "M1026 (model)"]
+	path = M1026 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M1026.git
+[submodule "M1121 (model)"]
+	path = M1121 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M1121.git
+[submodule "M1204 (model)"]
+	path = M1204 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M1204.git
+[submodule "M1204A (model)"]
+	path = M1204A (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M1204A.git
+[submodule "M1204B (model)"]
+	path = M1204B (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M1204B.git
+[submodule "M2406 (model)"]
+	path = M2406 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M2406.git
+[submodule "M2484B (model)"]
+	path = M2484B (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.M2484B.git
+[submodule "R series (Renaissance) (model)"]
+	path = R series (Renaissance) (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.R-series-Renaissance.git
+[submodule "R1400 (model)"]
+	path = R1400 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.R1400.git
+[submodule "RM450 (model)"]
+	path = RM450 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.RM450.git
+[submodule "ST2442 (model)"]
+	path = ST2442 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.ST2442.git
+[submodule "ST3642 (model)"]
+	path = ST3642 (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.ST3642.git
+[submodule "T1202A (model)"]
+	path = T1202A (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.T1202A.git
+[submodule "ON THE AIR console"]
+	path = ON THE AIR console
+	url = https://github.com/WardBeckSystems/CONSOLE.ON-THE-AIR-console.git
+[submodule "Olympics ST console"]
+	path = Olympics ST console
+	url = https://github.com/WardBeckSystems/CONSOLE.Olympics-ST-console.git
+[submodule "Ontario Place - Forum console"]
+	path = Ontario Place - Forum console
+	url = https://github.com/WardBeckSystems/CONSOLE.Ontario-Place-Forum-console.git
+[submodule "Red Deer WBS"]
+	path = Red Deer WBS
+	url = https://github.com/WardBeckSystems/CONSOLE.Red-Deer-WBS.git
+[submodule "ST console mono and st schematics for back planes"]
+	path = ST console mono and st schematics for back planes
+	url = https://github.com/WardBeckSystems/CONSOLE.ST-console-mono-and-st-schematics-for-back-planes.git
+[submodule "WBS 1979 custom L series full size"]
+	path = WBS 1979 custom L series full size
+	url = https://github.com/WardBeckSystems/CONSOLE.WBS-1979-custom-L-series-full-size.git
+[submodule "WBS St Series Stereo Console"]
+	path = WBS St Series Stereo Console
+	url = https://github.com/WardBeckSystems/CONSOLE.WBS-St-Series-Stereo-Console.git
+[submodule "WSVN"]
+	path = WSVN
+	url = https://github.com/WardBeckSystems/CONSOLE.WSVN.git
+[submodule "Ward Beck Systems 24x12 Console"]
+	path = Ward Beck Systems 24x12 Console
+	url = https://github.com/WardBeckSystems/CONSOLE.Ward-Beck-Systems-24x12-Console.git
+[submodule "Wood cabinet console"]
+	path = Wood cabinet console
+	url = https://github.com/WardBeckSystems/CONSOLE.Wood-cabinet-console.git
