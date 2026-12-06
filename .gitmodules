@@ -766,3 +766,9 @@
 [submodule "Wood cabinet console"]
 	path = Wood cabinet console
 	url = https://github.com/WardBeckSystems/CONSOLE.Wood-cabinet-console.git
+[submodule "R2K (model)"]
+	path = R2K (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.R2K.git
+[submodule "Renaissance TV (model)"]
+	path = Renaissance TV (model)
+	url = https://github.com/WardBeckSystems/CONSOLE.MODEL.Renaissance-TV.git

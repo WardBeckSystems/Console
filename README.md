@@ -2,9 +2,9 @@
 
 The audio and radio console jobs of Ward-Beck Systems, one folder per job number (YY####).
 
-Every project is its own repository, a submodule here (`git clone --recurse-submodules`, or clone one project on its own). Built from `WBSps.ca/2026/Consoles` by `tools/make_project_repos.py`; every project is also in `jobs.csv`.
+Every project is its own repository, checked out here as a submodule in its own folder: this repo is the one home of its projects (`git clone --recurse-submodules`, or clone one project on its own). WBSps.ca references this index. Made by `tools/make_project_repos.py`; every project is also in `jobs.csv`.
 
-## 256 projects
+## 258 projects
 
 | Job | Year | Project | Files |
 |---|---|---|---|
@@ -253,8 +253,10 @@ Every project is its own repository, a submodule here (`git clone --recurse-subm
 | — |  | [Ontario Place - Forum console](https://github.com/WardBeckSystems/CONSOLE.Ontario-Place-Forum-console) | 50 |
 | — |  | [R series (Renaissance) (model)](https://github.com/WardBeckSystems/CONSOLE.MODEL.R-series-Renaissance) | 482 |
 | — |  | [R1400 (model)](https://github.com/WardBeckSystems/CONSOLE.MODEL.R1400) | 4 |
+| — |  | [R2K (model)](https://github.com/WardBeckSystems/CONSOLE.MODEL.R2K) |  |
 | — |  | [RM450 (model)](https://github.com/WardBeckSystems/CONSOLE.MODEL.RM450) | 6 |
 | — | 1980-1989 | [Red Deer WBS](https://github.com/WardBeckSystems/CONSOLE.Red-Deer-WBS) | 258 |
+| — |  | [Renaissance TV (model)](https://github.com/WardBeckSystems/CONSOLE.MODEL.Renaissance-TV) |  |
 | — | 1980-1989 | [ST console mono and st schematics for back planes](https://github.com/WardBeckSystems/CONSOLE.ST-console-mono-and-st-schematics-for-back-planes) | 44 |
 | — |  | [ST2442 (model)](https://github.com/WardBeckSystems/CONSOLE.MODEL.ST2442) | 48 |
 | — |  | [ST3642 (model)](https://github.com/WardBeckSystems/CONSOLE.MODEL.ST3642) | 76 |
@@ -266,4 +268,4 @@ Every project is its own repository, a submodule here (`git clone --recurse-subm
 | — |  | [Wood cabinet console](https://github.com/WardBeckSystems/CONSOLE.Wood-cabinet-console) | 2 |
 
 ---
-© Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
+© Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)
