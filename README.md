@@ -4,6 +4,12 @@ The audio and radio console jobs of Ward-Beck Systems, one folder per job number
 
 Every project is its own repository, checked out here as a submodule in its own folder: this repo is the one home of its projects (`git clone --recurse-submodules`, or clone one project on its own). WBSps.ca references this index. Made by `tools/make_project_repos.py`; every project is also in `jobs.csv`.
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [20 listings seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## 258 projects
 
 | Job | Year | Project | Files |
