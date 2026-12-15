@@ -21,5 +21,5 @@ _Ward Beck Mixing Audio Console VU Meter New in the orig box_
 
 Ward Beck Mixing Audio Console VU Meter New in the orig box. Ward Beck Mixing Audio Console VU Meter in the orig box SOLD AS IS ~ TESTED never mounted or used original box Ward Beck Mixing Audio Console VU Meter in the orig box SOLD AS IS ~ TESTED never mounted or used original box
 
-![Mixing Audio Console VU Meter New in the orig box - 257560064920 - 01.jpg](<Mixing Audio Console VU Meter New in the orig box - 257560064920 - 01.jpg>)
-![Mixing Audio Console VU Meter New in the orig box - 257560064920 - 02.jpg](<Mixing Audio Console VU Meter New in the orig box - 257560064920 - 02.jpg>)
+![Mixing Audio Console VU Meter New in the orig box - 257560064920 - 01.jpg](<257560064920 - 01.jpg>)
+![Mixing Audio Console VU Meter New in the orig box - 257560064920 - 02.jpg](<257560064920 - 02.jpg>)

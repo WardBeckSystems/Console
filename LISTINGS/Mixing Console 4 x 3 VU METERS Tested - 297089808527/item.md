@@ -8,4 +8,4 @@ _Vintage WARD BECK WBS Mixing Console 4" x 3" VU METERS Tested_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/297089808527
 
-![Mixing Console 4 x 3 VU METERS Tested - 297089808527 - 01.jpg](<Mixing Console 4 x 3 VU METERS Tested - 297089808527 - 01.jpg>)
+![Mixing Console 4 x 3 VU METERS Tested - 297089808527 - 01.jpg](<297089808527 - 01.jpg>)

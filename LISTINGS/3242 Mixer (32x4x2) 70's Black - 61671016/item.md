@@ -33,5 +33,5 @@ Console would not include the WB compressors and eq's located in the right side 
 
 PSU’s etc…
 
-![3242 Mixer (32x4x2) 70's Black - 61671016 - 01.jpg](<3242 Mixer (32x4x2) 70's Black - 61671016 - 01.jpg>)
-![3242 Mixer (32x4x2) 70's Black - 61671016 - 02.jpg](<3242 Mixer (32x4x2) 70's Black - 61671016 - 02.jpg>)
+![3242 Mixer (32x4x2) 70's Black - 61671016 - 01.jpg](<61671016 - 01.jpg>)
+![3242 Mixer (32x4x2) 70's Black - 61671016 - 02.jpg](<61671016 - 02.jpg>)

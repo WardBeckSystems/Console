@@ -9,4 +9,4 @@ _WBS Ward Beck Systems Mixing Console VU Meters UNTESTED AS IS_
 - Condition: --not specified
 - Link: https://www.ebay.com/itm/197583006965
 
-![Mixing Console VU Meters UNTESTED AS IS - 197583006965 - 01.jpg](<Mixing Console VU Meters UNTESTED AS IS - 197583006965 - 01.jpg>)
+![Mixing Console VU Meters UNTESTED AS IS - 197583006965 - 01.jpg](<197583006965 - 01.jpg>)

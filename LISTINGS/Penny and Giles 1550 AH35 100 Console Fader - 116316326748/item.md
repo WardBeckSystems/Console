@@ -21,6 +21,6 @@ _Ward Beck Penny and Giles 1550 AH35 100 Console Fader_
 
 Ward Beck Penny and Giles 1550 AH35 100 Console Fader. Penny & Giles 1550 AH35 100 -- console slide fader from a Ward Beck desk. 3 available. Match model 1550 AH35 100 before ordering. Price is per fader; 3 available. Penny & Giles 1550 AH35 100 -- console slide fader from a Ward Beck desk. Used. 3 available. What it is: the genuine Penny & Giles slide fader (model 1550/AH35/100) pulled from a Ward Beck console -- the broadcast-studio-grade conductive-plastic fader used in vintage mixing desks. The exact-match replacement for consoles fitted with these faders. Use: replace a worn or scratchy fader in a compatible console -- restore smooth level control. Match model 1550 AH35 100 before ordering. Price is per fader; 3 available.
 
-![Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 01.jpg](<Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 01.jpg>)
-![Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 02.jpg](<Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 02.jpg>)
-![Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 03.jpg](<Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 03.jpg>)
+![Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 01.jpg](<116316326748 - 01.jpg>)
+![Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 02.jpg](<116316326748 - 02.jpg>)
+![Penny and Giles 1550 AH35 100 Console Fader - 116316326748 - 03.jpg](<116316326748 - 03.jpg>)

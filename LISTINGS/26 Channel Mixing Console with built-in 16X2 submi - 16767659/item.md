@@ -102,11 +102,11 @@ Price includes delivery in the continental US, if you pick-up expect to be $1000
 
 Go to this facebook home page and there will be several links with songs mixed on this console
 
-![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 01.jpg](<26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 01.jpg>)
-![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 02.jpg](<26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 02.jpg>)
-![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 03.jpg](<26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 03.jpg>)
-![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 04.jpg](<26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 04.jpg>)
-![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 05.jpg](<26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 05.jpg>)
-![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 06.jpg](<26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 06.jpg>)
-![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 07.jpg](<26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 07.jpg>)
-![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 08.jpg](<26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 08.jpg>)
+![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 01.jpg](<16767659 - 01.jpg>)
+![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 02.jpg](<16767659 - 02.jpg>)
+![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 03.jpg](<16767659 - 03.jpg>)
+![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 04.jpg](<16767659 - 04.jpg>)
+![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 05.jpg](<16767659 - 05.jpg>)
+![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 06.jpg](<16767659 - 06.jpg>)
+![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 07.jpg](<16767659 - 07.jpg>)
+![26 Channel Mixing Console with built-in 16X2 submi - 16767659 - 08.jpg](<16767659 - 08.jpg>)

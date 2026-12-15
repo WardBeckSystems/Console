@@ -19,11 +19,11 @@ Rare, clean module.
 Free shipping.
 Thanks!
 
-![Microphone Preamp Studio Console Talkback Module M - 23841044 - 01.jpg](<Microphone Preamp Studio Console Talkback Module M - 23841044 - 01.jpg>)
-![Microphone Preamp Studio Console Talkback Module M - 23841044 - 02.jpg](<Microphone Preamp Studio Console Talkback Module M - 23841044 - 02.jpg>)
-![Microphone Preamp Studio Console Talkback Module M - 23841044 - 03.jpg](<Microphone Preamp Studio Console Talkback Module M - 23841044 - 03.jpg>)
-![Microphone Preamp Studio Console Talkback Module M - 23841044 - 04.jpg](<Microphone Preamp Studio Console Talkback Module M - 23841044 - 04.jpg>)
-![Microphone Preamp Studio Console Talkback Module M - 23841044 - 05.jpg](<Microphone Preamp Studio Console Talkback Module M - 23841044 - 05.jpg>)
-![Microphone Preamp Studio Console Talkback Module M - 23841044 - 06.jpg](<Microphone Preamp Studio Console Talkback Module M - 23841044 - 06.jpg>)
-![Microphone Preamp Studio Console Talkback Module M - 23841044 - 07.jpg](<Microphone Preamp Studio Console Talkback Module M - 23841044 - 07.jpg>)
-![Microphone Preamp Studio Console Talkback Module M - 23841044 - 08.jpg](<Microphone Preamp Studio Console Talkback Module M - 23841044 - 08.jpg>)
+![Microphone Preamp Studio Console Talkback Module M - 23841044 - 01.jpg](<23841044 - 01.jpg>)
+![Microphone Preamp Studio Console Talkback Module M - 23841044 - 02.jpg](<23841044 - 02.jpg>)
+![Microphone Preamp Studio Console Talkback Module M - 23841044 - 03.jpg](<23841044 - 03.jpg>)
+![Microphone Preamp Studio Console Talkback Module M - 23841044 - 04.jpg](<23841044 - 04.jpg>)
+![Microphone Preamp Studio Console Talkback Module M - 23841044 - 05.jpg](<23841044 - 05.jpg>)
+![Microphone Preamp Studio Console Talkback Module M - 23841044 - 06.jpg](<23841044 - 06.jpg>)
+![Microphone Preamp Studio Console Talkback Module M - 23841044 - 07.jpg](<23841044 - 07.jpg>)
+![Microphone Preamp Studio Console Talkback Module M - 23841044 - 08.jpg](<23841044 - 08.jpg>)

@@ -21,8 +21,8 @@ _Ward Beck Penny and Giles PGF 4252 Console Fader_
 
 Ward Beck Penny and Giles PGF 4252 Console Fader. Untested sold as is parts or repair. Ward Beck Penny and Giles PGF 4252 Console Fader. Came from a Ward Beck Console. Untested sold as is parts or repair. Overall in good cosmetic condition as seen in photos. Will ship in 4 business days after payment received. Shipping will be 12 dollars flat rate across Canada and the continental United States. International bidders please inquire about price prior to bidding. Will combine shipping where possible. Payment must be made within 48 hours unless otherwise discussed. All packages are tracked and tracking info will be provided. Paypal only. Local pickup is available for no charge but transaction must be done in cash in person. Customs are the responsibility of the buyer. Will not cancel auction once a bid is placed.
 
-![Penny and Giles PGF 4252 Console Fader - 157202586230 - 01.jpg](<Penny and Giles PGF 4252 Console Fader - 157202586230 - 01.jpg>)
-![Penny and Giles PGF 4252 Console Fader - 157202586230 - 02.jpg](<Penny and Giles PGF 4252 Console Fader - 157202586230 - 02.jpg>)
-![Penny and Giles PGF 4252 Console Fader - 157202586230 - 03.jpg](<Penny and Giles PGF 4252 Console Fader - 157202586230 - 03.jpg>)
-![Penny and Giles PGF 4252 Console Fader - 157202586230 - 04.jpg](<Penny and Giles PGF 4252 Console Fader - 157202586230 - 04.jpg>)
-![Penny and Giles PGF 4252 Console Fader - 157202586230 - 05.jpg](<Penny and Giles PGF 4252 Console Fader - 157202586230 - 05.jpg>)
+![Penny and Giles PGF 4252 Console Fader - 157202586230 - 01.jpg](<157202586230 - 01.jpg>)
+![Penny and Giles PGF 4252 Console Fader - 157202586230 - 02.jpg](<157202586230 - 02.jpg>)
+![Penny and Giles PGF 4252 Console Fader - 157202586230 - 03.jpg](<157202586230 - 03.jpg>)
+![Penny and Giles PGF 4252 Console Fader - 157202586230 - 04.jpg](<157202586230 - 04.jpg>)
+![Penny and Giles PGF 4252 Console Fader - 157202586230 - 05.jpg](<157202586230 - 05.jpg>)

@@ -17,8 +17,8 @@ This is a rack unit with power supply and edge connectors for ward beck preamp/e
 
 Cheers!
 
-![Channel strip rack - 48628114 - 01.jpg](<Channel strip rack - 48628114 - 01.jpg>)
-![Channel strip rack - 48628114 - 02.jpg](<Channel strip rack - 48628114 - 02.jpg>)
-![Channel strip rack - 48628114 - 03.jpg](<Channel strip rack - 48628114 - 03.jpg>)
-![Channel strip rack - 48628114 - 04.jpg](<Channel strip rack - 48628114 - 04.jpg>)
-![Channel strip rack - 48628114 - 05.jpg](<Channel strip rack - 48628114 - 05.jpg>)
+![Channel strip rack - 48628114 - 01.jpg](<48628114 - 01.jpg>)
+![Channel strip rack - 48628114 - 02.jpg](<48628114 - 02.jpg>)
+![Channel strip rack - 48628114 - 03.jpg](<48628114 - 03.jpg>)
+![Channel strip rack - 48628114 - 04.jpg](<48628114 - 04.jpg>)
+![Channel strip rack - 48628114 - 05.jpg](<48628114 - 05.jpg>)

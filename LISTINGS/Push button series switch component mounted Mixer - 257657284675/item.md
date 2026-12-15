@@ -12,4 +12,4 @@ _Push button series switch component mounted Ward Beck Mixer Panel_
 
 Push button series switch component mounted Ward Beck Mixer Panel. Push button series switch component mounted Ward Beck Mixer Panel
 
-![Push button series switch component mounted Mixer - 257657284675 - 01.jpg](<Push button series switch component mounted Mixer - 257657284675 - 01.jpg>)
+![Push button series switch component mounted Mixer - 257657284675 - 01.jpg](<257657284675 - 01.jpg>)

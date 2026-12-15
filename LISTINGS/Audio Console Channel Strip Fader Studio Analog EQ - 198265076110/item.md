@@ -8,4 +8,4 @@ _Vintage WBS Ward Beck Audio Console Channel Strip Fader Studio Analog EQ_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/198265076110
 
-![Audio Console Channel Strip Fader Studio Analog EQ - 198265076110 - 01.jpg](<Audio Console Channel Strip Fader Studio Analog EQ - 198265076110 - 01.jpg>)
+![Audio Console Channel Strip Fader Studio Analog EQ - 198265076110 - 01.jpg](<198265076110 - 01.jpg>)

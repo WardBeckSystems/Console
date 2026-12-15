@@ -9,4 +9,4 @@ _Hammond 804 Vintage Output Transformers pair, ward beck console_
 - Condition: UsedUsedMore information - About this item condition
 - Link: https://www.ebay.com/itm/147221375359
 
-![Hammond 804 Output Transformers pair, console - 147221375359 - 01.jpg](<Hammond 804 Output Transformers pair, console - 147221375359 - 01.jpg>)
+![Hammond 804 Output Transformers pair, console - 147221375359 - 01.jpg](<147221375359 - 01.jpg>)

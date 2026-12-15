@@ -13,8 +13,8 @@ _(16) Ward Beck 8-bus routing modules for custom console -Electrodyne / Quad Eig
 
 (16) 8-bus routing modules by Ward Beck, model WBS M468L.  Each is passive and has latching switches for outputs 1-8.  Edge connector is double-sided and has 22 pins per side.   These are perfect for building a 16 x 8 mixing console.  All switches tested and are functioning properly.   I also am selling (10) Electrodyne summing amps in a separate listing.  They are pictured here but not included with the sale of routing modules.
 
-![(16) 8-bus routing modules for custom console - El - 18739034 - 01.jpg](<(16) 8-bus routing modules for custom console - El - 18739034 - 01.jpg>)
-![(16) 8-bus routing modules for custom console - El - 18739034 - 02.jpg](<(16) 8-bus routing modules for custom console - El - 18739034 - 02.jpg>)
-![(16) 8-bus routing modules for custom console - El - 18739034 - 03.jpg](<(16) 8-bus routing modules for custom console - El - 18739034 - 03.jpg>)
-![(16) 8-bus routing modules for custom console - El - 18739034 - 04.jpg](<(16) 8-bus routing modules for custom console - El - 18739034 - 04.jpg>)
-![(16) 8-bus routing modules for custom console - El - 18739034 - 05.jpg](<(16) 8-bus routing modules for custom console - El - 18739034 - 05.jpg>)
+![(16) 8-bus routing modules for custom console - El - 18739034 - 01.jpg](<18739034 - 01.jpg>)
+![(16) 8-bus routing modules for custom console - El - 18739034 - 02.jpg](<18739034 - 02.jpg>)
+![(16) 8-bus routing modules for custom console - El - 18739034 - 03.jpg](<18739034 - 03.jpg>)
+![(16) 8-bus routing modules for custom console - El - 18739034 - 04.jpg](<18739034 - 04.jpg>)
+![(16) 8-bus routing modules for custom console - El - 18739034 - 05.jpg](<18739034 - 05.jpg>)

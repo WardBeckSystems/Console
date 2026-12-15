@@ -62,8 +62,8 @@ You will need to basically buy the edge connectors that fit your module and that
 
 Learn how to rack up your modules!!!
 
-![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 01.jpg](<3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 01.jpg>)
-![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 02.jpg](<3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 02.jpg>)
-![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 03.jpg](<3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 03.jpg>)
-![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 04.jpg](<3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 04.jpg>)
-![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 05.jpg](<3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 05.jpg>)
+![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 01.jpg](<18212027 - 01.jpg>)
+![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 02.jpg](<18212027 - 02.jpg>)
+![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 03.jpg](<18212027 - 03.jpg>)
+![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 04.jpg](<18212027 - 04.jpg>)
+![3U Case with power supply fits 14 Quad Eight, Elec - 18212027 - 05.jpg](<18212027 - 05.jpg>)
