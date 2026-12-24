@@ -18,6 +18,13 @@ _Ward Beck Penny & Giles 1550 AH35 100 Mixing Console Faders Package Lot X13_
 | 2026|59-12-14 | 28.00 USD | LIVE |
 | 2026|59-12-14 | 89.99 USD | LIVE |
 | 2026|59-12-14 | 129.42 CAD | LIVE |
+| 2026|59-12-15 | 129.82 CAD | LIVE |
+| 2026|59-12-16 | 129.80 CAD | LIVE |
+| 2026|59-12-17 | 130.33 CAD | LIVE |
+| 2026|59-12-18 | 129.95 CAD | LIVE |
+| 2026|59-12-19 | 129.86 CAD | LIVE |
+| 2026|59-12-22 | 129.34 CAD | LIVE |
+| 2026|59-12-23 | 129.12 CAD | LIVE |
 
 ## Description
 

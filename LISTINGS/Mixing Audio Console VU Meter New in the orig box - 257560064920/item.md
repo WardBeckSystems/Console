@@ -16,6 +16,13 @@ _Ward Beck Mixing Audio Console VU Meter New in the orig box_
 |---|---|---|
 | 2026|59-12-14 | 15.00 USD | LIVE |
 | 2026|59-12-14 | 165.39 CAD | LIVE |
+| 2026|59-12-15 | 165.90 CAD | LIVE |
+| 2026|59-12-16 | 165.88 CAD | LIVE |
+| 2026|59-12-17 | 166.55 CAD | LIVE |
+| 2026|59-12-18 | 166.07 CAD | LIVE |
+| 2026|59-12-19 | 165.96 CAD | LIVE |
+| 2026|59-12-22 | 165.29 CAD | LIVE |
+| 2026|59-12-23 | 165.00 CAD | LIVE |
 
 ## Description
 

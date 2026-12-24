@@ -16,6 +16,8 @@ _Ward Beck Penny and Giles PGF 4252 Console Fader_
 |---|---|---|
 | 2026|59-12-14 | 12.00 USD | LIVE |
 | 2026|59-12-14 | 35.96 CAD | LIVE |
+| 2026|59-12-15 | 36.07 CAD | LIVE |
+| 2026|59-12-16 | 12.00 USD | ENDED |
 
 ## Description
 

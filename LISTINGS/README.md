@@ -2,6 +2,13 @@
 
 20 times Ward-Beck gear of this repo came up for sale (eBay, Reverb, Facebook Marketplace), newest first. Pictures are the sellers' photos at full size, named `<item id> - NN` in a folder `<first model> - <item id>`. Dates read year|years since 1967. Collected by 2027/tools/grow-repo, merged by Filtered Growth.
 
+## Push button series switch component mounted Mixer - 257657284675
+
+**LIVE** · US $50.00 · 2026|59-12-19 · Allentown, Pennsylvania, US · [details](<Push button series switch component mounted Mixer - 257657284675/item.md>)
+
+<a href="Push%20button%20series%20switch%20component%20mounted%20Mixer%20-%20257657284675/257657284675%20-%2001.jpg"><img src="Push%20button%20series%20switch%20component%20mounted%20Mixer%20-%20257657284675/257657284675%20-%2001.jpg" width="200" alt="Push button series switch component mounted Mixer - 257657284675 - 01.jpg"></a>
+
+
 ## Mixing Audio Console VU Meter New in the orig box - 257560064920
 
 **LIVE** · US $115.00 · 2026|59-12-14 · Allentown, Pennsylvania, US · [details](<Mixing Audio Console VU Meter New in the orig box - 257560064920/item.md>)
@@ -21,16 +28,16 @@
 <a href="Penny%20%26%20Giles%201550%20AH35%20100%20Mixing%20Console%20Faders%20-%20168920805427/168920805427%20-%2005.jpg"><img src="Penny%20%26%20Giles%201550%20AH35%20100%20Mixing%20Console%20Faders%20-%20168920805427/168920805427%20-%2005.jpg" width="200" alt="Penny &amp; Giles 1550 AH35 100 Mixing Console Faders - 168920805427 - 05.jpg"></a>
 
 
-## Penny & Giles 4252 F U AX D Mixing Console Faders - 960299689676
+## Penny & Giles 4252 F U AX D Mixing Console Faders - 105512769
 
-**LIVE** · US $89.99or Best Offer · 2026|59-12-14 · North York, Ontario, CA · [details](<Penny & Giles 4252 F U AX D Mixing Console Faders - 960299689676/item.md>)
+**SOLD** · $89.99 · 2026|59-12-14 · North York, Canada · [details](<Penny & Giles 4252 F U AX D Mixing Console Faders - 105512769/item.md>)
 
-<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2001.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2001.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 960299689676 - 01.jpg"></a>
-<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2002.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2002.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 960299689676 - 02.jpg"></a>
-<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2003.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2003.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 960299689676 - 03.jpg"></a>
-<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2004.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2004.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 960299689676 - 04.jpg"></a>
-<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2005.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2005.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 960299689676 - 05.jpg"></a>
-<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2006.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20960299689676/960299689676%20-%2006.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 960299689676 - 06.jpg"></a>
+<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2001.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2001.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 105512769 - 01.jpg"></a>
+<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2002.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2002.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 105512769 - 02.jpg"></a>
+<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2003.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2003.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 105512769 - 03.jpg"></a>
+<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2004.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2004.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 105512769 - 04.jpg"></a>
+<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2005.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2005.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 105512769 - 05.jpg"></a>
+<a href="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2006.jpg"><img src="Penny%20%26%20Giles%204252%20F%20U%20AX%20D%20Mixing%20Console%20Faders%20-%20105512769/105512769%20-%2006.jpg" width="200" alt="Penny &amp; Giles 4252 F U AX D Mixing Console Faders - 105512769 - 06.jpg"></a>
 
 
 ## Penny and Giles 1550 AH35 100 Console Fader - 116316326748
@@ -66,13 +73,6 @@
 **SOLD** · $175.00 · 2026|59-11-09 · Clarksville, Tennessee, United States · [details](<Hammond 804 Output Transformers pair, console - 147221375359/item.md>)
 
 <a href="Hammond%20804%20Output%20Transformers%20pair%2C%20console%20-%20147221375359/147221375359%20-%2001.jpg"><img src="Hammond%20804%20Output%20Transformers%20pair%2C%20console%20-%20147221375359/147221375359%20-%2001.jpg" width="200" alt="Hammond 804 Output Transformers pair, console - 147221375359 - 01.jpg"></a>
-
-
-## Push button series switch component mounted Mixer - 257657284675
-
-**LIVE** · $50.00 Buy It Now, $13.00 Shipping, eBay Money Back Guarantee · 2026|59-08-02 · Allentown, Pennsylvania, US · [details](<Push button series switch component mounted Mixer - 257657284675/item.md>)
-
-<a href="Push%20button%20series%20switch%20component%20mounted%20Mixer%20-%20257657284675/257657284675%20-%2001.jpg"><img src="Push%20button%20series%20switch%20component%20mounted%20Mixer%20-%20257657284675/257657284675%20-%2001.jpg" width="200" alt="Push button series switch component mounted Mixer - 257657284675 - 01.jpg"></a>
 
 
 ## Audio Console Channel Strip Fader Studio Analog EQ - 198265076110

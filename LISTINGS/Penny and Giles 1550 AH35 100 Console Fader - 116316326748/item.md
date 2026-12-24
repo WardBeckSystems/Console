@@ -16,6 +16,12 @@ _Ward Beck Penny and Giles 1550 AH35 100 Console Fader_
 |---|---|---|
 | 2026|59-12-14 | 9.99 USD | LIVE |
 | 2026|59-12-14 | 35.94 CAD | LIVE |
+| 2026|59-12-15 | 36.05 CAD | LIVE |
+| 2026|59-12-17 | 36.19 CAD | LIVE |
+| 2026|59-12-18 | 36.09 CAD | LIVE |
+| 2026|59-12-19 | 36.06 CAD | LIVE |
+| 2026|59-12-22 | 35.92 CAD | LIVE |
+| 2026|59-12-23 | 35.86 CAD | LIVE |
 
 ## Description
 
