@@ -54,3 +54,5 @@
 !PINOUTS/* - RTO-144 Connections.pdf
 !KICAD/**
 !SOFTWARE/**/*.svg
+# for-sale listing photos (Filtered Growth) are published
+!LISTINGS/**
